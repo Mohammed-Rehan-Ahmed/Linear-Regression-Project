@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sales Prediction App</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f4f4;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            width: 400px;
+            margin: auto;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+
+        h2 {
+            color: #333;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Advertising Sales Prediction</h2>
+
+    <form action="/predict" method="post">
+        <input type="text" name="TV" placeholder="TV Advertising Budget" required>
+        <input type="text" name="Radio" placeholder="Radio Advertising Budget" required>
+        <input type="text" name="Newspaper" placeholder="Newspaper Advertising Budget" required>
+
+        <button type="submit">Predict Sales</button>
+    </form>
+
+    <h3>{{ prediction_text }}</h3>
+</div>
+
+</body>
+</html>
